@@ -64,7 +64,7 @@
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 3,
-          "remove_islands": 0,
+          "remove_islands": 1,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -214,6 +214,7 @@
         0.1016,
         0.150876,
         0.1778,
+        0.2,
         0.254,
         0.508
       ],
@@ -978,7 +979,7 @@
         "uuid": "fada1793-9545-408a-a2eb-09625ac57d2b"
       }
     ],
-    "used_designators": "R1-110,R180-181,R183-208,R213-217,R238,#FLG1-13,#FLG15,BZ1,#PWR1-247,#PWR263-267,#PWR271-272,#PWR278-289,#PWR332-335,#PWR338,#PWR346-347,D1-18,D30-39,C1-121,C127-129,CR1,FB1-6,FID1-3,H1-4,J1-19,L1-3,P1,Q1-7,Q13-21,SW1-2,TP1-47,TP132-140,TP147-166,TP199,U1-28,Y1-3",
+    "used_designators": "R1-110,R180-181,R183-208,R213-217,R238,#FLG1-13,#FLG15,BZ1,#PWR1-247,#PWR263-267,#PWR271-272,#PWR278-289,#PWR332-335,#PWR338,#PWR346-347,D1-18,D30-39,C1-121,C127-129,CR1,FB1-6,FID1-3,H1-4,J1-19,L1-3,P1,Q1-7,Q13-21,SW1-2,TP1-47,TP132-140,TP147-166,TP199,U1-28,Y1-6",
     "variants": [
       {
         "name": "My VARIANT DARNIT"
