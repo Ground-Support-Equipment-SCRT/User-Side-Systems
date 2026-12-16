@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 8,
+    "active_layer": 6,
     "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [],
@@ -34,7 +34,6 @@
       "footprint_text",
       "footprint_anchors",
       "ratsnest",
-      "grid",
       "footprints_front",
       "footprints_back",
       "footprint_values",
@@ -53,7 +52,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "00000000_00000000_00000000_82002367",
+    "visible_layers": "00000000_00000000_00000000_80000165",
     "zone_display_mode": 0
   },
   "git": {
@@ -102,12 +101,12 @@
     "col_widths": [
       108,
       98,
-      75,
-      61,
-      65,
-      77,
+      82,
       67,
-      65,
+      71,
+      84,
+      72,
+      71,
       61,
       61,
       61,

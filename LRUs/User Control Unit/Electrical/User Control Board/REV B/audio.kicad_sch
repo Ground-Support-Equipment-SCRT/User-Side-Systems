@@ -1791,12 +1791,6 @@
 		(uuid "3353aa17-cd00-4b17-919d-2b5ed604cfa9")
 	)
 	(junction
-		(at 86.36 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3a8fe3c9-080a-49cb-938e-264a74de11a6")
-	)
-	(junction
 		(at 144.78 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1827,22 +1821,10 @@
 		(uuid "9d98a942-1634-4fcc-a4f8-518c50ae6c47")
 	)
 	(junction
-		(at 93.98 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a9f6c6e8-df02-4bfc-861d-3396a90f7d79")
-	)
-	(junction
 		(at 110.49 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b2e24398-5b41-4a1c-ac42-5b4029131123")
-	)
-	(junction
-		(at 109.22 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b36023a5-fffd-4c72-863e-614a7afe8bf5")
 	)
 	(junction
 		(at 119.38 59.69)
@@ -1900,16 +1882,6 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 111.76) (xy 93.98 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07dc85b8-5c78-4a55-9fbd-64923d76093d")
-	)
-	(wire
-		(pts
 			(xy 110.49 82.55) (xy 110.49 83.82)
 		)
 		(stroke
@@ -1917,16 +1889,6 @@
 			(type default)
 		)
 		(uuid "09c374cf-7c63-4a3a-a468-1b8ad5db92c6")
-	)
-	(wire
-		(pts
-			(xy 86.36 109.22) (xy 86.36 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a10870f-3b39-4164-990d-3dbb1ccd12ed")
 	)
 	(wire
 		(pts
@@ -1970,16 +1932,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 111.76) (xy 93.98 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e6de50f-2654-4197-ad0f-785d0863686b")
-	)
-	(wire
-		(pts
 			(xy 163.83 116.84) (xy 163.83 120.65)
 		)
 		(stroke
@@ -2007,16 +1959,6 @@
 			(type default)
 		)
 		(uuid "2826efbb-a007-4856-8018-218abd22fdb3")
-	)
-	(wire
-		(pts
-			(xy 109.22 125.73) (xy 109.22 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "290610ae-a023-4b96-a1cf-a15ba4450160")
 	)
 	(wire
 		(pts
@@ -2067,6 +2009,16 @@
 			(type default)
 		)
 		(uuid "3e11d99d-bf14-4d01-b31e-37351446006d")
+	)
+	(wire
+		(pts
+			(xy 109.22 116.84) (xy 109.22 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41f739c3-31dd-469d-93ac-e15fbb72c6cd")
 	)
 	(wire
 		(pts
@@ -2260,16 +2212,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 125.73) (xy 93.98 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "71790aef-24e5-49e3-963b-12c4c190feac")
-	)
-	(wire
-		(pts
 			(xy 222.25 99.06) (xy 199.39 99.06)
 		)
 		(stroke
@@ -2380,6 +2322,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 109.22) (xy 86.36 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88555547-6431-4ae1-81bd-b4fe3e5a6d3d")
+	)
+	(wire
+		(pts
 			(xy 151.13 104.14) (xy 147.32 104.14)
 		)
 		(stroke
@@ -2440,13 +2392,13 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 116.84) (xy 109.22 116.84)
+			(xy 93.98 111.76) (xy 93.98 127)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ae73c676-9b50-4d18-b076-30a1afe0038c")
+		(uuid "ac551581-6d14-4b43-b122-f85e5d0fdbed")
 	)
 	(wire
 		(pts
@@ -2550,16 +2502,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 125.73) (xy 86.36 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0028503-5e32-4ad2-a770-cb08c0a40612")
-	)
-	(wire
-		(pts
 			(xy 78.74 125.73) (xy 78.74 127)
 		)
 		(stroke
@@ -2597,16 +2539,6 @@
 			(type default)
 		)
 		(uuid "da732fa2-96a6-4627-989f-e10194d106bc")
-	)
-	(wire
-		(pts
-			(xy 109.22 116.84) (xy 109.22 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dcbc0f84-ba54-4085-968b-5d404202321c")
 	)
 	(wire
 		(pts
@@ -2657,16 +2589,6 @@
 			(type default)
 		)
 		(uuid "f34084a9-d6f0-4457-b759-e4fc88bd59cc")
-	)
-	(wire
-		(pts
-			(xy 72.39 109.22) (xy 86.36 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fbd9cf93-25e5-4986-9337-86531f6b371b")
 	)
 	(label "AVDD"
 		(at 102.87 76.2 0)
@@ -2760,30 +2682,6 @@
 			)
 		)
 	)
-	(global_label "FLT"
-		(shape input)
-		(at 72.39 109.22 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7ff132b7-7a85-4669-98b0-36cf545c5525")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 66.3205 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "SCK"
 		(shape input)
 		(at 72.39 104.14 180)
@@ -2797,54 +2695,6 @@
 		(uuid "8c5af9da-bc4e-4a76-84df-b7cee28ad338")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 65.6553 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "FMT"
-		(shape input)
-		(at 72.39 116.84 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9235c012-3311-4370-9a43-90968aad44ee")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 65.8972 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "DEMP"
-		(shape input)
-		(at 72.39 111.76 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "926d85fa-7997-4b7f-8448-8b5ad97e2e2c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 64.2644 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3350,149 +3200,6 @@
 			(project "user_control_board"
 				(path "/f418a64f-48cd-47f7-8d75-ffcc87c1fdc3"
 					(reference "#PWR0138")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 86.36 123.19 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "183eaf90-f9ea-429e-802b-1836c3363d0a")
-		(property "Reference" "R53"
-			(at 87.884 120.904 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 87.884 122.682 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 86.36 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RES SMD 10K OHM 1% 1/10W 0402"
-			(at 86.36 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 87.884 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint Size" "0402"
-			(at 90.424 126.238 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C25744"
-			(at 86.36 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vmax" ""
-			(at 86.36 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Imax" ""
-			(at 86.36 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vf" ""
-			(at 86.36 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "61a8c67d-f5a7-4bd6-b11e-5b87832941ba")
-		)
-		(pin "2"
-			(uuid "fd98a3a8-1979-401f-8e24-bb918d68327f")
-		)
-		(instances
-			(project "user_control_board"
-				(path "/f418a64f-48cd-47f7-8d75-ffcc87c1fdc3"
-					(reference "R53")
 					(unit 1)
 				)
 			)
@@ -4229,149 +3936,6 @@
 			(project "user_control_board"
 				(path "/f418a64f-48cd-47f7-8d75-ffcc87c1fdc3"
 					(reference "R57")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 93.98 123.19 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "358a7148-a852-473c-9e25-999ed5c29623")
-		(property "Reference" "R54"
-			(at 95.504 120.904 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 95.504 122.682 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 93.98 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RES SMD 10K OHM 1% 1/10W 0402"
-			(at 93.98 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 95.504 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint Size" "0402"
-			(at 98.044 126.238 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C25744"
-			(at 93.98 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vmax" ""
-			(at 93.98 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Imax" ""
-			(at 93.98 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vf" ""
-			(at 93.98 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a05123c7-a2ae-4cdc-b36b-6d4205f770d2")
-		)
-		(pin "2"
-			(uuid "4e4732b3-0753-42b4-91d5-6c418a1dddca")
-		)
-		(instances
-			(project "user_control_board"
-				(path "/f418a64f-48cd-47f7-8d75-ffcc87c1fdc3"
-					(reference "R54")
 					(unit 1)
 				)
 			)
@@ -6572,149 +6136,6 @@
 							(value "10uF")
 						)
 					)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 109.22 123.19 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9acccb10-0f58-4ff2-a0a8-af9fcd7a48df")
-		(property "Reference" "R56"
-			(at 110.744 120.904 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 110.744 122.682 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 109.22 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RES SMD 10K OHM 1% 1/10W 0402"
-			(at 109.22 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 110.744 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint Size" "0402"
-			(at 113.284 126.238 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C25744"
-			(at 109.22 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vmax" ""
-			(at 109.22 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Imax" ""
-			(at 109.22 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vf" ""
-			(at 109.22 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1d663a46-338b-4e3a-9a49-eaae5d9c519b")
-		)
-		(pin "2"
-			(uuid "6eeec792-7320-458b-a0d8-dba814e8e106")
-		)
-		(instances
-			(project "user_control_board"
-				(path "/f418a64f-48cd-47f7-8d75-ffcc87c1fdc3"
-					(reference "R56")
-					(unit 1)
 				)
 			)
 		)
